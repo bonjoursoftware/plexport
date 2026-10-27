@@ -9,17 +9,17 @@ repository = "https://github.com/bonjoursoftware/plexport"
 package-mode = false
 
 [tool.poetry.dependencies]
-pymongo = "4.17.0"
+pymongo = "4.19.0"
 python = "^3.14"
-requests = "2.34.0"
-urllib3 = "2.7.0"
+requests = "2.34.2"
+urllib3 = "2.8.0"
 
 [tool.poetry.group.dev.dependencies]
-black = "26.3.1"
-flake8 = "7.3.0"
+black = "26.10.1"
+flake8 = "7.4.1"
 mongita = "1.2.0"
-mypy = "2.1.0"
-pytest = "9.0.3"
+mypy = "2.4.0"
+pytest = "9.1.1"
 pytest-cov = "7.1.0"
 
 [build-system]
